@@ -9,6 +9,10 @@ file = "config/create-server.toml"
 hash = "f3799d6899adc5ec3c3b285b8af81e73ae3415aae45508550d87e8fc4efd4fe8"
 
 [[files]]
+file = "config/create_jetpack-common.toml"
+hash = "0066ab24fb4fbb2561b886af8a8083ce2f16b2533395cc600230d9bbc00140ca"
+
+[[files]]
 file = "config/fallingtree.json"
 hash = "f41648fbc38cb6dcf1b8bf19a6250cf223a6634def4f86b3636062baa98e792a"
 
