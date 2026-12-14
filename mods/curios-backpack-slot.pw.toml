@@ -1,0 +1,13 @@
+name = "Curios Backpack Slot"
+filename = "curios_backpack_slot-neoforge-1.21.1-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "20beed6b34da6d9892b38be92ebbbc1d5ea5e093"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9426236
+project-id = 1740896
