@@ -84,6 +84,7 @@ Current values are in `/config`; `git log -p config/<file>` shows what changed.
 - **Create Slice & Dice vs Create: Central Kitchen.** Both convert Farmer's Delight's cutting recipes, with unknown interaction. Not yet tested. Central Kitchen covers everything Slice & Dice does except its Sprinkler block, so the fix would be to remove Slice & Dice.
 - **Early-game bottlenecks.** Iron and zinc felt very scarce, and the Blaze Burner (for mechanical crafters) was the second wall. These notes predate Create: Resource Tweaks, so re-evaluate.
 - **AE2 meteors spawn too frequently.**
+- **Respawn point on a Sable sub-level sends the player to plot-space coordinates (Dec 14). A sleeping bag on an Aeronautics contraption put a player at about x=20.48M, z=20.48M on respawn. Chunk generation there threw an NPE (ChunkMap.acquireGeneration, chunkholder null), and the server hung. Logging in repeats it because the bad position is saved in the player data. Fix: edit playerdata/<uuid>.dat (Pos, Dimension, Spawn* tags). Rule: no beds or bags on contraptions until fixed upstream.**
 
 ## Open tasks
 

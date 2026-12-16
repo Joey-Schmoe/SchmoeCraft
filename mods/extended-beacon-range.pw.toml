@@ -1,0 +1,13 @@
+name = "Extended Beacon Range"
+filename = "extendedbeaconrange-neoforge-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8260c5a0a469e78f22974b0b036b3621fd792b1f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8473269
+project-id = 1463213
