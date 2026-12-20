@@ -89,7 +89,7 @@ packwiz refresh
 
 ### Editing config files
 
->**Everything in `/config` is pushed to the server and clients on load, overwriting their copies. Make all config changes in the pack's `/config` files.**
+>**Make all config changes in the pack's `/config` files. packwiz replaces the copy on the server and on clients only when the pack's version of that file has changed. Until then, edits made in game stay, so a player's settings can drift from the pack. When the file does change, the whole file is replaced and those edits are lost.**
 
 - packwiz doesn't generate config files. Copy the file from the server's `config` folder into the pack first, then edit it.
 - **Don't change a mod's settings through its in-game menu while connected to the server.** Create: Jetpack crashed the server doing this (the menu tried to sync the change using a server-only method). Edit the file in the pack instead.

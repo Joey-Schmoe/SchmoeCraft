@@ -340,7 +340,7 @@ _version = 5
 			updateBranch = "AUTO"
 			#
 			# Automatically check for updates on game launch?
-			enableAutoUpdater = true
+			enableAutoUpdater = false
 			#
 			# Should Distant Horizons silently, automatically download and install new versions? 
 			# This setting is force disabled on dedicated servers for stability reasons.
@@ -538,7 +538,7 @@ _version = 5
 				# Note:
 				# If you see gaps, or holes you may have to change
 				# worldCompression to [MERGE_SAME_BLOCKS] and re-generate the LODs.
-				ignoredRenderBlockCsv = "minecraft:barrier,minecraft:structure_void,minecraft:light,minecraft:tripwire,minecraft:brown_mushroom"
+				ignoredRenderBlockCsv = "minecraft:barrier,minecraft:structure_void,minecraft:light,minecraft:tripwire,minecraft:brown_mushroom,create:copycat_step,create:copycat_panel,create:copycat_bars,create:copycat_base,create_connected:copycat_beam,create_connected:copycat_block,create_connected:copycat_board,create_connected:copycat_fence,create_connected:copycat_fence_gate,create_connected:copycat_slab,create_connected:copycat_stairs,create_connected:copycat_vertical_step,create_connected:copycat_wall,create_connected:wrapped_copycat_fence,create_connected:wrapped_copycat_fence_gate,create_connected:wrapped_copycat_stairs,create_connected:wrapped_copycat_wall"
 				#
 				# A comma separated list of block resource locations that will be removed 
 				# when on top of water.
