@@ -458,6 +458,11 @@ hash = "ebd63b777dae82396b65a4e63b1a6fbb285ce365036437d48fd65d0868a9e4de"
 metafile = true
 
 [[files]]
+file = "mods/moonlight.pw.toml"
+hash = "e5a170dab0807e7c1ad23333b73dd00dc2f6e719bd824212614624efd63ef6f4"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
@@ -580,6 +585,11 @@ metafile = true
 [[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "8570c3bf9c3811db6a0bf36218270df792dc9de8231103100e1f3e2f1ac41e01"
+metafile = true
+
+[[files]]
+file = "mods/vertical-slabs-everywhere.pw.toml"
+hash = "684651dc0fc294db6ea2fa0a99d2e9bde5ae443fb8ae2665325259759123fdbe"
 metafile = true
 
 [[files]]

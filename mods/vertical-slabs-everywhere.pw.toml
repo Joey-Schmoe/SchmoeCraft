@@ -1,0 +1,14 @@
+name = "Vertical Slabs Everywhere"
+filename = "vertical_slabs_everywhere-1.21.1-1.0.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/8hDLxXg3/versions/SEhDjpA8/vertical_slabs_everywhere-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "f85ee2dd770278cfd00d65662271f25ec5f3a734b580897def77093bd9f6572da9fed1ec3ebbb812a734a2173537235dd5c3ed6c17b046d74d98a6ed1f0c9fba"
+
+[update]
+[update.modrinth]
+mod-id = "8hDLxXg3"
+version = "SEhDjpA8"
