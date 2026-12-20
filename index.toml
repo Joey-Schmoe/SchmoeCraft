@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "cb11b7647c92b6ca35a61e743631373be3a7cc56ee829706fe1107a7936c1301"
+hash = "ceb96c42ec347e8adc3a6d8e2bd61ffa321dba493220436fc0c1df35805959a1"
 
 [[files]]
 file = "config/create-server.toml"
@@ -319,7 +319,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "0c20fea3407ed0db85b4b171f1820a24987f2659946fadd30bae044205041b09"
+hash = "3f16e2e4a6115d30ee2dc885e94a672b815a372ff4d917055b880dc332f950f0"
 metafile = true
 
 [[files]]

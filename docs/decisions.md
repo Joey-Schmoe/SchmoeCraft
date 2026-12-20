@@ -52,6 +52,9 @@ Current values are in `/config`; `git log -p config/<file>` shows what changed.
 | `create-server.toml` | `packagePortRange = 10` | Raised from 5. Reason not recorded. |
 | `create_jetpack-common.toml` | `hover_descend = -0.001` | Slower descent while hovering (default -0.03). Edit the file, not the in-game menu (crashes the server). |
 | `DistantHorizons.toml` | `logGarbageCollectorWarning = false`, `showGarbageCollectorWarning = false` | Suppress a false-positive warning in logs and on client join. |
+| `DistantHorizons.toml` | `numberOfThreads = 2` (was 4) | The server has 4 cores, shared with the media stack. Distant terrain fills in more slowly; players with a faster PC can raise it in their own game. |
+| `DistantHorizons.toml` | `ignoredRenderBlockCsv` lists all 17 copycat blocks from Create and Create: Connected | Distant Horizons draws copycats wrong, so they are hidden in LODs. |
+| `DistantHorizons.toml` | `enableAutoUpdater = false` | Players keep the version the pack ships. |
 | `fallingtree.json` | `maxSize = 200` | Allow larger trees to be cut in one go (default 100). |
 | `tectonic.json` | `continents_scale = 0.25`, `ocean_offset = -0.85` | Continent and ocean size. In Tectonic's config, lowering numbers tends to *increase* effects. `ocean_offset` at -1 or lower generated landless mushroom-field biomes in the ocean, spawning mod structures underwater. -0.8 is the default; -0.85 is **confirmed working** on the current world. History: ocean_offset -2, -1, -0.75, -0.85; continents_scale 0.3, 0.1, 0.15, 0.25. |
 | `terralith.json` | `skylands = false` | Removes floating (sky) islands. |
@@ -72,7 +75,7 @@ Current values are in `/config`; `git log -p config/<file>` shows what changed.
 | Elytra Slot + Caelus | Own equipment slot for elytras (via Curios) and Create: Jetpack functionality on them. |
 | Create: Oxidized | Copper aging recipes. |
 | Dynamic Waters | Flowing rivers. |
-| Distant Horizons | LOD rendering. Also usable as the pregenerator. |
+| Distant Horizons | LOD rendering. Also usable as the pregenerator. **Pinned at 3.3.3 (Dec 20).** Updating to 3.4.1 resets the whole config file to Distant Horizons' defaults, on the server and for every player (tested). After such an update, rebuild the pack's config from the new version's file. 3.4.0 also draws nearby LODs with real block shapes by default (`enableBlockModels`), which may cost performance; not measured. |
 
 **Version constraints:** Sodium must be 0.8.12 or newer for Sable 2.0+ and Aeronautics 1.3+ (older advice for Sodium 0.6.x is outdated). Mods that depend on Sodium Options API are incompatible. Shaders and Iris have known rendering problems with Aeronautics contraptions, so keep them optional. Addon blocks from other mods may need Sable compat patches for mass and behavior (check the Sable Addons directory).
 
