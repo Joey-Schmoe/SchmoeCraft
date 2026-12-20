@@ -94,7 +94,7 @@ hash = "2a26ea38c563ed28ff4928ddba64239d5bc5df12a40e06e1bbae23ed3b0ce079"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "1afe6475fc9d960cd74494da4549d0ec292e9e07953683736fd5fc40bb3c8589"
+hash = "7bfedff1086dd0135272fcee6f516e7ac0aad450f5922e80c2c4767e4d16f941"
 
 [[files]]
 file = "config/tectonic.json"
