@@ -184,7 +184,7 @@ metafile = true
 
 [[files]]
 file = "mods/chipped-variants.pw.toml"
-hash = "22420509a8bb6d2069067ed79c858ad572fe3661ac03fcb4f179adc9d248a536"
+hash = "28713a9f8db594ae9d605f6fd552e0d63e7cc6784abf34edcde2dda61dfeb3ce"
 metafile = true
 
 [[files]]
